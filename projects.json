@@ -1,0 +1,76 @@
+[
+  {
+    "id": "temporal-realities",
+    "title": "Temporal Realities",
+    "description": "When the World Breathed That Year and the ambition of worlds you can explore across time.",
+    "url": "temporal-realities/",
+    "image": "assets/project-temporal.svg",
+    "order": 10,
+    "status": "vision",
+    "links": []
+  },
+  {
+    "id": "living-history",
+    "title": "Living History",
+    "description": "A source-linked historical atlas with two interactive research exemplars.",
+    "url": "https://94cdb9kdw8-tech.github.io/living-history/",
+    "image": null,
+    "order": 20,
+    "status": "research-preview",
+    "links": [
+      {
+        "label": "The Divided Republic",
+        "url": "https://94cdb9kdw8-tech.github.io/living-history/civil-war/"
+      },
+      {
+        "label": "The Age of Revolutions",
+        "url": "https://94cdb9kdw8-tech.github.io/living-history/french-revolution/"
+      }
+    ]
+  },
+  {
+    "id": "cabinet",
+    "title": "The Cabinet",
+    "description": "An independent collection of interactive digital curiosities.",
+    "url": "https://94cdb9kdw8-tech.github.io/cabinet/",
+    "image": "assets/project-cabinet.svg",
+    "order": 30,
+    "status": "published",
+    "links": [
+      {
+        "label": "The Weight of Civilizations",
+        "url": "https://94cdb9kdw8-tech.github.io/cabinet/the-weight-of-civilizations/"
+      }
+    ]
+  },
+  {
+    "id": "library",
+    "title": "The Library",
+    "description": "A reading gateway to the four Reflections essays.",
+    "url": "library/",
+    "image": "assets/project-library.svg",
+    "order": 35,
+    "status": "gateway",
+    "links": []
+  },
+  {
+    "id": "archive",
+    "title": "The Archive",
+    "description": "A gateway to the existing Scrolls and Artifacts collections.",
+    "url": "archive/",
+    "image": "assets/project-archive.svg",
+    "order": 40,
+    "status": "gateway",
+    "links": []
+  },
+  {
+    "id": "scenario",
+    "title": "#scenario01191991",
+    "description": "The original Scenario website, with a public opening scroll and links to its collections.",
+    "url": "https://scenario01191991.com/",
+    "image": "assets/project-scenario.svg",
+    "order": 50,
+    "status": "external",
+    "links": []
+  }
+]
