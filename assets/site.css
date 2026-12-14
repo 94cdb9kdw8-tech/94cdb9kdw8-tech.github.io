@@ -175,3 +175,20 @@ summary { cursor: pointer; padding-block: .35rem; }
   .dedication { margin-top: .65rem; }
   .preview-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+.footer nav { gap: .2rem 1.05rem; }
+.footer nav a { color: var(--cobalt); text-decoration: underline; }
+.hero--contact { align-items: center; }
+.hero--contact h1 { font-size: clamp(3rem, 7.5vw, 7rem); line-height: .94; }
+.hero--contact .hero-summary { max-width: 38ch; margin-block: 1.35rem .85rem; }
+.hero--contact .hero-image { max-height: 470px; object-fit: cover; }
+.contact-action { margin-block: 1.25rem .7rem; }
+.contact-link {
+  display: inline-block; padding: .68rem 1rem; min-height: 44px;
+  color: var(--paper); background: var(--cobalt); font-weight: 700;
+}
+.contact-messaging { color: var(--muted); max-width: 44ch; }
+@media (max-width: 760px) {
+  .hero--contact { gap: 1.4rem; }
+  .hero--contact .hero-image { max-height: 190px; }
+}

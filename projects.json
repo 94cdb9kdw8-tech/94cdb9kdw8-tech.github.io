@@ -13,18 +13,18 @@
     "id": "living-history",
     "title": "Living History",
     "description": "A source-linked historical atlas with two interactive research exemplars.",
-    "url": "https://94cdb9kdw8-tech.github.io/living-history/",
+    "url": "https://bridgewrightguild.com/living-history/",
     "image": null,
     "order": 20,
     "status": "research-preview",
     "links": [
       {
         "label": "The Divided Republic",
-        "url": "https://94cdb9kdw8-tech.github.io/living-history/civil-war/"
+        "url": "https://bridgewrightguild.com/living-history/civil-war/"
       },
       {
         "label": "The Age of Revolutions",
-        "url": "https://94cdb9kdw8-tech.github.io/living-history/french-revolution/"
+        "url": "https://bridgewrightguild.com/living-history/french-revolution/"
       }
     ]
   },
@@ -32,14 +32,14 @@
     "id": "cabinet",
     "title": "The Cabinet",
     "description": "An independent collection of interactive digital curiosities.",
-    "url": "https://94cdb9kdw8-tech.github.io/cabinet/",
+    "url": "https://bridgewrightguild.com/cabinet/",
     "image": "assets/project-cabinet.svg",
     "order": 30,
     "status": "published",
     "links": [
       {
         "label": "The Weight of Civilizations",
-        "url": "https://94cdb9kdw8-tech.github.io/cabinet/the-weight-of-civilizations/"
+        "url": "https://bridgewrightguild.com/cabinet/the-weight-of-civilizations/"
       }
     ]
   },
