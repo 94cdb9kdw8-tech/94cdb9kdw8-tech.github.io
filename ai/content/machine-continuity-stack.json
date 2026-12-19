@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "id": "machine-continuity-stack",
+  "type": "framework",
+  "title": "Machine Continuity Stack",
+  "author": "Arthvidya",
+  "date": "2026-07-20",
+  "date_precision": "day",
+  "provenance": {
+    "source_type": "Founding article",
+    "source_locator": "https://x.com/BrdgwrghtGld/status/2079338279485259854",
+    "verification_status": "not-independently-authenticated",
+    "note": "Guild record of the July 20, 2026 founding article."
+  },
+  "version": "0.1",
+  "editorial_status": "verbatim-extract",
+  "epistemic_class": "conceptual-framework",
+  "endorsement": null,
+  "rights": {
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Bridgewright Guild / Arthvidya",
+    "scope": "Eligible original text. Guild identity, identifying marks, and third-party material are excluded."
+  },
+  "canonical_url": "https://bridgewrightguild.com/foundational-inquiry/#machine-continuity-stack",
+  "relationships": [
+    {
+      "id": "founding-article",
+      "basis": "Verbatim extract from the founding article."
+    }
+  ],
+  "public_eligible": true,
+  "body": "The danger is not simply that machines become more intelligent. It is that the Machine Continuity Stack—context, retrieval, persistent memory, personalization, tool use, and automated action—begins to mediate every layer of the human stack.\nWhen a system shapes your attention, curates your memory, interprets your preferences, and executes your actions, the issue is no longer convenience alone.\nThe issue is authorship.",
+  "terms": [
+    "context",
+    "retrieval",
+    "persistent memory",
+    "personalization",
+    "tool use",
+    "automated action"
+  ]
+}

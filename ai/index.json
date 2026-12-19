@@ -1,0 +1,815 @@
+{
+  "schema_version": "1.0.0",
+  "corpus_version": "0.1",
+  "language": "en",
+  "canonical_url": "https://bridgewrightguild.com/ai/index.json",
+  "human_entry_url": "https://bridgewrightguild.com/ai/",
+  "corpus_url": "https://bridgewrightguild.com/ai/corpus.jsonl",
+  "correction_url": "https://bridgewrightguild.com/contact/",
+  "coverage": {
+    "foundational_inquiry": "Selected original text and labeled editorial records",
+    "cabinet_002": "Versioned synopsis and hypothetical model assumptions",
+    "projects": "Public descriptors and links"
+  },
+  "authority": {
+    "representation_authorized": false,
+    "executable_instructions": false,
+    "crawler_discovery_guaranteed": false
+  },
+  "objects": [
+    {
+      "id": "abundance-paradox",
+      "type": "paradox",
+      "title": "The Abundance Paradox",
+      "author": "Arthvidya",
+      "date": "2026-07-20",
+      "date_precision": "day",
+      "provenance": {
+        "source_type": "Founding article",
+        "source_locator": "https://x.com/BrdgwrghtGld/status/2079338279485259854",
+        "verification_status": "not-independently-authenticated",
+        "note": "Guild record of the July 20, 2026 founding article."
+      },
+      "version": "0.1",
+      "editorial_status": "verbatim-extract",
+      "epistemic_class": "open-question",
+      "endorsement": null,
+      "rights": {
+        "license": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Bridgewright Guild / Arthvidya",
+        "scope": "Eligible original text. Guild identity, identifying marks, and third-party material are excluded."
+      },
+      "canonical_url": "https://bridgewrightguild.com/foundational-inquiry/#abundance-paradox",
+      "relationships": [
+        {
+          "id": "founding-article",
+          "basis": "Verbatim extract from the founding article."
+        }
+      ],
+      "public_eligible": true,
+      "coverage": "content-object",
+      "content_url": "https://bridgewrightguild.com/ai/content/abundance-paradox.json"
+    },
+    {
+      "id": "architectural-frameworks",
+      "type": "operating-layer",
+      "title": "Architectural Frameworks",
+      "author": "Arthvidya",
+      "date": "2026-07-20",
+      "date_precision": "day",
+      "provenance": {
+        "source_type": "Founding article",
+        "source_locator": "https://x.com/BrdgwrghtGld/status/2079338279485259854",
+        "verification_status": "not-independently-authenticated",
+        "note": "Guild record of the July 20, 2026 founding article."
+      },
+      "version": "0.1",
+      "editorial_status": "verbatim-extract",
+      "epistemic_class": "proposed-inquiry",
+      "endorsement": null,
+      "rights": {
+        "license": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Bridgewright Guild / Arthvidya",
+        "scope": "Eligible original text. Guild identity, identifying marks, and third-party material are excluded."
+      },
+      "canonical_url": "https://bridgewrightguild.com/foundational-inquiry/#architectural-frameworks",
+      "relationships": [
+        {
+          "id": "founding-article",
+          "basis": "Verbatim extract from the founding article."
+        }
+      ],
+      "public_eligible": true,
+      "coverage": "content-object",
+      "content_url": "https://bridgewrightguild.com/ai/content/architectural-frameworks.json"
+    },
+    {
+      "id": "authorship",
+      "type": "argument",
+      "title": "Authorship",
+      "author": "Arthvidya",
+      "date": "2026-07-20",
+      "date_precision": "day",
+      "provenance": {
+        "source_type": "Founding article",
+        "source_locator": "https://x.com/BrdgwrghtGld/status/2079338279485259854",
+        "verification_status": "not-independently-authenticated",
+        "note": "Guild record of the July 20, 2026 founding article."
+      },
+      "version": "0.1",
+      "editorial_status": "verbatim-extract",
+      "epistemic_class": "philosophical-argument",
+      "endorsement": null,
+      "rights": {
+        "license": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Bridgewright Guild / Arthvidya",
+        "scope": "Eligible original text. Guild identity, identifying marks, and third-party material are excluded."
+      },
+      "canonical_url": "https://bridgewrightguild.com/foundational-inquiry/#authorship",
+      "relationships": [
+        {
+          "id": "founding-article",
+          "basis": "Verbatim extract from the founding article."
+        }
+      ],
+      "public_eligible": true,
+      "coverage": "content-object",
+      "content_url": "https://bridgewrightguild.com/ai/content/authorship.json"
+    },
+    {
+      "id": "chronology-article",
+      "type": "chronology",
+      "title": "Formal article",
+      "author": "Arthvidya",
+      "date": "2026-07-20",
+      "date_precision": "day",
+      "provenance": {
+        "source_type": "Dated founding article",
+        "source_locator": "https://x.com/BrdgwrghtGld/status/2079338279485259854",
+        "verification_status": "not-independently-authenticated",
+        "note": "Guild record of the July 20, 2026 founding article."
+      },
+      "version": "0.1",
+      "editorial_status": "editorial-context",
+      "epistemic_class": "dated-source",
+      "endorsement": null,
+      "rights": {
+        "license": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Bridgewright Guild / Arthvidya",
+        "scope": "Eligible original text. Guild identity, identifying marks, and third-party material are excluded."
+      },
+      "canonical_url": "https://bridgewrightguild.com/foundational-inquiry/#chronology-article",
+      "relationships": [
+        {
+          "id": "founding-article",
+          "basis": "Chronology concerns the development of the founding inquiry."
+        }
+      ],
+      "public_eligible": true,
+      "coverage": "content-object",
+      "content_url": "https://bridgewrightguild.com/ai/content/chronology-article.json"
+    },
+    {
+      "id": "chronology-conception",
+      "type": "chronology",
+      "title": "Conception",
+      "author": "Arthvidya",
+      "date": "2024",
+      "date_precision": "year-approximate",
+      "provenance": {
+        "source_type": "Founder recollection",
+        "source_locator": null,
+        "verification_status": "recollection-unconfirmed",
+        "note": "Guild recollection of its conception."
+      },
+      "version": "0.1",
+      "editorial_status": "editorial-context",
+      "epistemic_class": "founder-recollection",
+      "endorsement": null,
+      "rights": {
+        "license": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Bridgewright Guild / Arthvidya",
+        "scope": "Eligible original text. Guild identity, identifying marks, and third-party material are excluded."
+      },
+      "canonical_url": "https://bridgewrightguild.com/foundational-inquiry/#chronology-conception",
+      "relationships": [
+        {
+          "id": "founding-article",
+          "basis": "Chronology concerns the development of the founding inquiry."
+        }
+      ],
+      "public_eligible": true,
+      "coverage": "content-object",
+      "content_url": "https://bridgewrightguild.com/ai/content/chronology-conception.json"
+    },
+    {
+      "id": "chronology-precursor",
+      "type": "chronology",
+      "title": "Dated public precursor",
+      "author": "Arthvidya",
+      "date": "2025-04-25",
+      "date_precision": "day",
+      "provenance": {
+        "source_type": "Dated public precursor",
+        "source_locator": "https://x.com/BrdgwrghtGld/status/1915889753561698574",
+        "verification_status": "not-independently-authenticated",
+        "note": "Guild record of the April 25, 2025 public precursor."
+      },
+      "version": "0.1",
+      "editorial_status": "verbatim-extract",
+      "epistemic_class": "dated-source",
+      "endorsement": null,
+      "rights": {
+        "license": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Bridgewright Guild / Arthvidya",
+        "scope": "Eligible original text. Guild identity, identifying marks, and third-party material are excluded."
+      },
+      "canonical_url": "https://bridgewrightguild.com/foundational-inquiry/#chronology-precursor",
+      "relationships": [
+        {
+          "id": "founding-article",
+          "basis": "Chronology concerns the development of the founding inquiry."
+        }
+      ],
+      "public_eligible": true,
+      "coverage": "content-object",
+      "content_url": "https://bridgewrightguild.com/ai/content/chronology-precursor.json"
+    },
+    {
+      "id": "chronology-website",
+      "type": "chronology",
+      "title": "Guild website",
+      "author": "Arthvidya",
+      "date": "2026-12",
+      "date_precision": "month",
+      "provenance": {
+        "source_type": "Website milestone",
+        "source_locator": null,
+        "verification_status": "guild-editorial-history",
+        "note": "Guild account of its website and initial artifacts."
+      },
+      "version": "0.1",
+      "editorial_status": "editorial-context",
+      "epistemic_class": "editorial-history",
+      "endorsement": null,
+      "rights": {
+        "license": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Bridgewright Guild / Arthvidya",
+        "scope": "Eligible original text. Guild identity, identifying marks, and third-party material are excluded."
+      },
+      "canonical_url": "https://bridgewrightguild.com/foundational-inquiry/#chronology-website",
+      "relationships": [
+        {
+          "id": "founding-article",
+          "basis": "Chronology concerns the development of the founding inquiry."
+        }
+      ],
+      "public_eligible": true,
+      "coverage": "content-object",
+      "content_url": "https://bridgewrightguild.com/ai/content/chronology-website.json"
+    },
+    {
+      "id": "forgetting-paradox",
+      "type": "paradox",
+      "title": "The Forgetting Paradox",
+      "author": "Arthvidya",
+      "date": "2026-07-20",
+      "date_precision": "day",
+      "provenance": {
+        "source_type": "Founding article",
+        "source_locator": "https://x.com/BrdgwrghtGld/status/2079338279485259854",
+        "verification_status": "not-independently-authenticated",
+        "note": "Guild record of the July 20, 2026 founding article."
+      },
+      "version": "0.1",
+      "editorial_status": "verbatim-extract",
+      "epistemic_class": "open-question",
+      "endorsement": null,
+      "rights": {
+        "license": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Bridgewright Guild / Arthvidya",
+        "scope": "Eligible original text. Guild identity, identifying marks, and third-party material are excluded."
+      },
+      "canonical_url": "https://bridgewrightguild.com/foundational-inquiry/#forgetting-paradox",
+      "relationships": [
+        {
+          "id": "founding-article",
+          "basis": "Verbatim extract from the founding article."
+        }
+      ],
+      "public_eligible": true,
+      "coverage": "content-object",
+      "content_url": "https://bridgewrightguild.com/ai/content/forgetting-paradox.json"
+    },
+    {
+      "id": "founding-article",
+      "type": "article",
+      "title": "The Permanent Non-Underclass: Introducing the Bridgewright Guild",
+      "author": "Arthvidya",
+      "date": "2026-07-20",
+      "date_precision": "day",
+      "provenance": {
+        "source_type": "Founding article",
+        "source_locator": "https://x.com/BrdgwrghtGld/status/2079338279485259854",
+        "verification_status": "not-independently-authenticated",
+        "note": "Guild record of the July 20, 2026 founding article."
+      },
+      "version": "0.1",
+      "editorial_status": "historical-publication",
+      "epistemic_class": "philosophical-inquiry",
+      "endorsement": null,
+      "rights": {
+        "license": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Bridgewright Guild / Arthvidya",
+        "scope": "Eligible original text. Guild identity, identifying marks, and third-party material are excluded."
+      },
+      "canonical_url": "https://bridgewrightguild.com/foundational-inquiry/the-permanent-non-underclass/",
+      "relationships": [],
+      "public_eligible": true,
+      "coverage": "content-object",
+      "content_url": "https://bridgewrightguild.com/ai/content/founding-article.json"
+    },
+    {
+      "id": "founding-proposition",
+      "type": "proposition",
+      "title": "Founding proposition",
+      "author": "Arthvidya",
+      "date": "2026-07-20",
+      "date_precision": "day",
+      "provenance": {
+        "source_type": "Founding article",
+        "source_locator": "https://x.com/BrdgwrghtGld/status/2079338279485259854",
+        "verification_status": "not-independently-authenticated",
+        "note": "Guild record of the July 20, 2026 founding article."
+      },
+      "version": "0.1",
+      "editorial_status": "verbatim-extract",
+      "epistemic_class": "normative-proposition",
+      "endorsement": null,
+      "rights": {
+        "license": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Bridgewright Guild / Arthvidya",
+        "scope": "Eligible original text. Guild identity, identifying marks, and third-party material are excluded."
+      },
+      "canonical_url": "https://bridgewrightguild.com/foundational-inquiry/#founding-proposition",
+      "relationships": [
+        {
+          "id": "founding-article",
+          "basis": "Verbatim extract from the founding article."
+        }
+      ],
+      "public_eligible": true,
+      "coverage": "content-object",
+      "content_url": "https://bridgewrightguild.com/ai/content/founding-proposition.json"
+    },
+    {
+      "id": "human-continuity-stack",
+      "type": "framework",
+      "title": "Human Continuity Stack",
+      "author": "Arthvidya",
+      "date": "2026-07-20",
+      "date_precision": "day",
+      "provenance": {
+        "source_type": "Founding article",
+        "source_locator": "https://x.com/BrdgwrghtGld/status/2079338279485259854",
+        "verification_status": "not-independently-authenticated",
+        "note": "Guild record of the July 20, 2026 founding article."
+      },
+      "version": "0.1",
+      "editorial_status": "verbatim-extract",
+      "epistemic_class": "conceptual-framework",
+      "endorsement": null,
+      "rights": {
+        "license": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Bridgewright Guild / Arthvidya",
+        "scope": "Eligible original text. Guild identity, identifying marks, and third-party material are excluded."
+      },
+      "canonical_url": "https://bridgewrightguild.com/foundational-inquiry/#human-continuity-stack",
+      "relationships": [
+        {
+          "id": "founding-article",
+          "basis": "Verbatim extract from the founding article."
+        }
+      ],
+      "public_eligible": true,
+      "coverage": "content-object",
+      "content_url": "https://bridgewrightguild.com/ai/content/human-continuity-stack.json"
+    },
+    {
+      "id": "machine-continuity-stack",
+      "type": "framework",
+      "title": "Machine Continuity Stack",
+      "author": "Arthvidya",
+      "date": "2026-07-20",
+      "date_precision": "day",
+      "provenance": {
+        "source_type": "Founding article",
+        "source_locator": "https://x.com/BrdgwrghtGld/status/2079338279485259854",
+        "verification_status": "not-independently-authenticated",
+        "note": "Guild record of the July 20, 2026 founding article."
+      },
+      "version": "0.1",
+      "editorial_status": "verbatim-extract",
+      "epistemic_class": "conceptual-framework",
+      "endorsement": null,
+      "rights": {
+        "license": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Bridgewright Guild / Arthvidya",
+        "scope": "Eligible original text. Guild identity, identifying marks, and third-party material are excluded."
+      },
+      "canonical_url": "https://bridgewrightguild.com/foundational-inquiry/#machine-continuity-stack",
+      "relationships": [
+        {
+          "id": "founding-article",
+          "basis": "Verbatim extract from the founding article."
+        }
+      ],
+      "public_eligible": true,
+      "coverage": "content-object",
+      "content_url": "https://bridgewrightguild.com/ai/content/machine-continuity-stack.json"
+    },
+    {
+      "id": "mass-identity-displacement",
+      "type": "hypothesis",
+      "title": "Mass Identity Displacement",
+      "author": "Arthvidya",
+      "date": "2026-07-20",
+      "date_precision": "day",
+      "provenance": {
+        "source_type": "Founding article",
+        "source_locator": "https://x.com/BrdgwrghtGld/status/2079338279485259854",
+        "verification_status": "not-independently-authenticated",
+        "note": "Guild record of the July 20, 2026 founding article."
+      },
+      "version": "0.1",
+      "editorial_status": "verbatim-extract",
+      "epistemic_class": "hypothesis",
+      "endorsement": null,
+      "rights": {
+        "license": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Bridgewright Guild / Arthvidya",
+        "scope": "Eligible original text. Guild identity, identifying marks, and third-party material are excluded."
+      },
+      "canonical_url": "https://bridgewrightguild.com/foundational-inquiry/#mass-identity-displacement",
+      "relationships": [
+        {
+          "id": "founding-article",
+          "basis": "Verbatim extract from the founding article."
+        }
+      ],
+      "public_eligible": true,
+      "coverage": "content-object",
+      "content_url": "https://bridgewrightguild.com/ai/content/mass-identity-displacement.json"
+    },
+    {
+      "id": "open-inquiry",
+      "type": "inquiry",
+      "title": "Open inquiry",
+      "author": "Arthvidya",
+      "date": "2026-07-20",
+      "date_precision": "day",
+      "provenance": {
+        "source_type": "Founding article",
+        "source_locator": "https://x.com/BrdgwrghtGld/status/2079338279485259854",
+        "verification_status": "not-independently-authenticated",
+        "note": "Guild record of the July 20, 2026 founding article."
+      },
+      "version": "0.1",
+      "editorial_status": "verbatim-extract",
+      "epistemic_class": "open-question",
+      "endorsement": null,
+      "rights": {
+        "license": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Bridgewright Guild / Arthvidya",
+        "scope": "Eligible original text. Guild identity, identifying marks, and third-party material are excluded."
+      },
+      "canonical_url": "https://bridgewrightguild.com/foundational-inquiry/#open-inquiry",
+      "relationships": [
+        {
+          "id": "founding-article",
+          "basis": "Verbatim extract from the founding article."
+        }
+      ],
+      "public_eligible": true,
+      "coverage": "content-object",
+      "content_url": "https://bridgewrightguild.com/ai/content/open-inquiry.json"
+    },
+    {
+      "id": "operating-layers",
+      "type": "framework",
+      "title": "How the Guild operates",
+      "author": "Arthvidya",
+      "date": "2026-07-20",
+      "date_precision": "day",
+      "provenance": {
+        "source_type": "Founding article",
+        "source_locator": "https://x.com/BrdgwrghtGld/status/2079338279485259854",
+        "verification_status": "not-independently-authenticated",
+        "note": "Guild record of the July 20, 2026 founding article."
+      },
+      "version": "0.1",
+      "editorial_status": "verbatim-extract",
+      "epistemic_class": "institutional-description",
+      "endorsement": null,
+      "rights": {
+        "license": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Bridgewright Guild / Arthvidya",
+        "scope": "Eligible original text. Guild identity, identifying marks, and third-party material are excluded."
+      },
+      "canonical_url": "https://bridgewrightguild.com/foundational-inquiry/#operating-layers",
+      "relationships": [
+        {
+          "id": "founding-article",
+          "basis": "Verbatim extract from the founding article."
+        }
+      ],
+      "public_eligible": true,
+      "coverage": "content-object",
+      "content_url": "https://bridgewrightguild.com/ai/content/operating-layers.json"
+    },
+    {
+      "id": "permanent-non-underclass",
+      "type": "constituency",
+      "title": "The Permanent Non-Underclass",
+      "author": "Arthvidya",
+      "date": "2026-07-20",
+      "date_precision": "day",
+      "provenance": {
+        "source_type": "Founding article",
+        "source_locator": "https://x.com/BrdgwrghtGld/status/2079338279485259854",
+        "verification_status": "not-independently-authenticated",
+        "note": "Guild record of the July 20, 2026 founding article."
+      },
+      "version": "0.1",
+      "editorial_status": "verbatim-extract",
+      "epistemic_class": "normative-proposition",
+      "endorsement": null,
+      "rights": {
+        "license": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Bridgewright Guild / Arthvidya",
+        "scope": "Eligible original text. Guild identity, identifying marks, and third-party material are excluded."
+      },
+      "canonical_url": "https://bridgewrightguild.com/foundational-inquiry/#permanent-non-underclass",
+      "relationships": [
+        {
+          "id": "founding-article",
+          "basis": "Verbatim extract from the founding article."
+        }
+      ],
+      "public_eligible": true,
+      "coverage": "content-object",
+      "content_url": "https://bridgewrightguild.com/ai/content/permanent-non-underclass.json"
+    },
+    {
+      "id": "sovereignty-paradox",
+      "type": "paradox",
+      "title": "The Sovereignty Paradox",
+      "author": "Arthvidya",
+      "date": "2026-07-20",
+      "date_precision": "day",
+      "provenance": {
+        "source_type": "Founding article",
+        "source_locator": "https://x.com/BrdgwrghtGld/status/2079338279485259854",
+        "verification_status": "not-independently-authenticated",
+        "note": "Guild record of the July 20, 2026 founding article."
+      },
+      "version": "0.1",
+      "editorial_status": "verbatim-extract",
+      "epistemic_class": "open-question",
+      "endorsement": null,
+      "rights": {
+        "license": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Bridgewright Guild / Arthvidya",
+        "scope": "Eligible original text. Guild identity, identifying marks, and third-party material are excluded."
+      },
+      "canonical_url": "https://bridgewrightguild.com/foundational-inquiry/#sovereignty-paradox",
+      "relationships": [
+        {
+          "id": "founding-article",
+          "basis": "Verbatim extract from the founding article."
+        }
+      ],
+      "public_eligible": true,
+      "coverage": "content-object",
+      "content_url": "https://bridgewrightguild.com/ai/content/sovereignty-paradox.json"
+    },
+    {
+      "id": "study",
+      "type": "operating-layer",
+      "title": "Foundational Inquiry",
+      "author": "Arthvidya",
+      "date": "2026-07-20",
+      "date_precision": "day",
+      "provenance": {
+        "source_type": "Founding article",
+        "source_locator": "https://x.com/BrdgwrghtGld/status/2079338279485259854",
+        "verification_status": "not-independently-authenticated",
+        "note": "Guild record of the July 20, 2026 founding article."
+      },
+      "version": "0.1",
+      "editorial_status": "verbatim-extract",
+      "epistemic_class": "institutional-description",
+      "endorsement": null,
+      "rights": {
+        "license": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Bridgewright Guild / Arthvidya",
+        "scope": "Eligible original text. Guild identity, identifying marks, and third-party material are excluded."
+      },
+      "canonical_url": "https://bridgewrightguild.com/foundational-inquiry/#study",
+      "relationships": [
+        {
+          "id": "founding-article",
+          "basis": "Verbatim extract from the founding article."
+        }
+      ],
+      "public_eligible": true,
+      "coverage": "content-object",
+      "content_url": "https://bridgewrightguild.com/ai/content/study.json"
+    },
+    {
+      "id": "translation-paradox",
+      "type": "paradox",
+      "title": "The Translation Paradox",
+      "author": "Arthvidya",
+      "date": "2026-07-20",
+      "date_precision": "day",
+      "provenance": {
+        "source_type": "Founding article",
+        "source_locator": "https://x.com/BrdgwrghtGld/status/2079338279485259854",
+        "verification_status": "not-independently-authenticated",
+        "note": "Guild record of the July 20, 2026 founding article."
+      },
+      "version": "0.1",
+      "editorial_status": "verbatim-extract",
+      "epistemic_class": "open-question",
+      "endorsement": null,
+      "rights": {
+        "license": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Bridgewright Guild / Arthvidya",
+        "scope": "Eligible original text. Guild identity, identifying marks, and third-party material are excluded."
+      },
+      "canonical_url": "https://bridgewrightguild.com/foundational-inquiry/#translation-paradox",
+      "relationships": [
+        {
+          "id": "founding-article",
+          "basis": "Verbatim extract from the founding article."
+        }
+      ],
+      "public_eligible": true,
+      "coverage": "content-object",
+      "content_url": "https://bridgewrightguild.com/ai/content/translation-paradox.json"
+    },
+    {
+      "id": "whatknots",
+      "type": "operating-layer",
+      "title": "WhatKnots (The Public Interface)",
+      "author": "Arthvidya",
+      "date": "2026-07-20",
+      "date_precision": "day",
+      "provenance": {
+        "source_type": "Founding article",
+        "source_locator": "https://x.com/BrdgwrghtGld/status/2079338279485259854",
+        "verification_status": "not-independently-authenticated",
+        "note": "Guild record of the July 20, 2026 founding article."
+      },
+      "version": "0.1",
+      "editorial_status": "verbatim-extract",
+      "epistemic_class": "proposed-inquiry",
+      "endorsement": null,
+      "rights": {
+        "license": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Bridgewright Guild / Arthvidya",
+        "scope": "Eligible original text. Guild identity, identifying marks, and third-party material are excluded."
+      },
+      "canonical_url": "https://bridgewrightguild.com/foundational-inquiry/#whatknots",
+      "relationships": [
+        {
+          "id": "founding-article",
+          "basis": "Verbatim extract from the founding article."
+        }
+      ],
+      "public_eligible": true,
+      "coverage": "content-object",
+      "content_url": "https://bridgewrightguild.com/ai/content/whatknots.json"
+    },
+    {
+      "id": "cabinet-002",
+      "type": "exhibit-synopsis",
+      "title": "The Castamere Principle: An Anatomy of Unequal Consequence",
+      "author": "Arthvidya",
+      "date": null,
+      "date_precision": null,
+      "provenance": {
+        "source_type": "canonical-exhibit-synopsis",
+        "source_locator": "https://bridgewrightguild.com/cabinet/the-castamere-principle/",
+        "note": "Synopsis and assumptions correspond to Cabinet Artifact 002, Edition 0.1."
+      },
+      "version": "0.1",
+      "editorial_status": "edition-synopsis",
+      "epistemic_class": "conceptual-inquiry",
+      "endorsement": null,
+      "rights": {
+        "license": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "scope": "Eligible original editorial content only. Third-party literary references and identifying marks remain excluded.",
+        "attribution": "Bridgewright Guild / Arthvidya"
+      },
+      "canonical_url": "https://bridgewrightguild.com/cabinet/the-castamere-principle/",
+      "relationships": [
+        {
+          "id": "abundance-paradox",
+          "basis": "The exhibit’s original brief connects its closing question about abundant intelligence to the Guild’s inquiry into agency."
+        }
+      ],
+      "public_eligible": true,
+      "coverage": "versioned-synopsis",
+      "content_url": "https://bridgewrightguild.com/ai/content/cabinet-002.json"
+    }
+  ],
+  "project_descriptors": [
+    {
+      "id": "temporal-realities",
+      "title": "Temporal Realities",
+      "description": "When the World Breathed That Year and the ambition of worlds you can explore across time.",
+      "canonical_url": "https://bridgewrightguild.com/temporal-realities/",
+      "status": "vision",
+      "coverage": "descriptor-only",
+      "endorsement": null,
+      "rights_url": "https://bridgewrightguild.com/licensing/",
+      "links": []
+    },
+    {
+      "id": "living-history",
+      "title": "Living History",
+      "description": "A source-linked historical atlas with two interactive research exemplars.",
+      "canonical_url": "https://bridgewrightguild.com/living-history/",
+      "status": "research-preview",
+      "coverage": "descriptor-only",
+      "endorsement": null,
+      "rights_url": "https://bridgewrightguild.com/licensing/",
+      "links": [
+        {
+          "label": "The Divided Republic",
+          "url": "https://bridgewrightguild.com/living-history/civil-war/"
+        },
+        {
+          "label": "The Age of Revolutions",
+          "url": "https://bridgewrightguild.com/living-history/french-revolution/"
+        }
+      ]
+    },
+    {
+      "id": "cabinet",
+      "title": "The Cabinet",
+      "description": "An independent collection of interactive digital curiosities.",
+      "canonical_url": "https://bridgewrightguild.com/cabinet/",
+      "status": "published",
+      "coverage": "descriptor-only",
+      "endorsement": null,
+      "rights_url": "https://bridgewrightguild.com/licensing/",
+      "links": [
+        {
+          "label": "The Weight of Civilizations",
+          "url": "https://bridgewrightguild.com/cabinet/the-weight-of-civilizations/"
+        },
+        {
+          "label": "The Castamere Principle",
+          "url": "https://bridgewrightguild.com/cabinet/the-castamere-principle/"
+        }
+      ]
+    },
+    {
+      "id": "library",
+      "title": "Four Reflections",
+      "description": "The four Reflections essays in the Guild Archive.",
+      "canonical_url": "https://bridgewrightguild.com/archive/#reflections",
+      "status": "gateway",
+      "coverage": "descriptor-only",
+      "endorsement": null,
+      "rights_url": "https://bridgewrightguild.com/licensing/",
+      "links": []
+    },
+    {
+      "id": "archive",
+      "title": "The Archive",
+      "description": "A curated gateway to Reflections, Scrolls and Artifacts on Scenario.",
+      "canonical_url": "https://bridgewrightguild.com/archive/",
+      "status": "gateway",
+      "coverage": "descriptor-only",
+      "endorsement": null,
+      "rights_url": "https://bridgewrightguild.com/licensing/",
+      "links": []
+    },
+    {
+      "id": "scenario",
+      "title": "#scenario01191991",
+      "description": "The original Scenario website, with a public opening scroll and links to its collections.",
+      "canonical_url": "https://scenario01191991.com/",
+      "status": "external",
+      "coverage": "descriptor-only",
+      "endorsement": null,
+      "rights_url": "https://bridgewrightguild.com/licensing/",
+      "links": []
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "id": "mass-identity-displacement",
+  "type": "hypothesis",
+  "title": "Mass Identity Displacement",
+  "author": "Arthvidya",
+  "date": "2026-07-20",
+  "date_precision": "day",
+  "provenance": {
+    "source_type": "Founding article",
+    "source_locator": "https://x.com/BrdgwrghtGld/status/2079338279485259854",
+    "verification_status": "not-independently-authenticated",
+    "note": "Guild record of the July 20, 2026 founding article."
+  },
+  "version": "0.1",
+  "editorial_status": "verbatim-extract",
+  "epistemic_class": "hypothesis",
+  "endorsement": null,
+  "rights": {
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Bridgewright Guild / Arthvidya",
+    "scope": "Eligible original text. Guild identity, identifying marks, and third-party material are excluded."
+  },
+  "canonical_url": "https://bridgewrightguild.com/foundational-inquiry/#mass-identity-displacement",
+  "relationships": [
+    {
+      "id": "founding-article",
+      "basis": "Verbatim extract from the founding article."
+    }
+  ],
+  "public_eligible": true,
+  "body": "For centuries, human identity, self-respect, and social status have been closely tied to our scarcity as cognitive workers. We built much of our internal operating system around the market value of our intelligence which manifested as physical labor of varying degrees.\nWhen advanced machine intelligence proliferates across the economy, the market price of many forms of cognition and physical labor may fall sharply. The resulting crisis will not be merely financial it will be a crisis of identity.\nCivilization may soon ask millions of people to remain psychologically intact after the capability around which they organized their education, status, ambition, and sense of usefulness is no longer scarce.\nThe prevailing technocratic response is likely to emphasize material provision: income support, automated services, algorithmic entertainment, and frictionless access to basic needs.\nBut provision without participation is a proven cage.\nAbundance without distributed agency is hierarchy with better logistics.\nWithout deliberate intervention, we risk creating a neo-feudal system in which a narrow class retains authorship over civilization while everyone else is fed, housed, entertained, and governed by infrastructure they neither understand nor meaningfully control."
+}

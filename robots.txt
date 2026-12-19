@@ -1,0 +1,2 @@
+User-agent: *
+Sitemap: https://bridgewrightguild.com/sitemap.xml

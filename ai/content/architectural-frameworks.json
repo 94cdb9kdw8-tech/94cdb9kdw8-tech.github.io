@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "id": "architectural-frameworks",
+  "type": "operating-layer",
+  "title": "Architectural Frameworks",
+  "author": "Arthvidya",
+  "date": "2026-07-20",
+  "date_precision": "day",
+  "provenance": {
+    "source_type": "Founding article",
+    "source_locator": "https://x.com/BrdgwrghtGld/status/2079338279485259854",
+    "verification_status": "not-independently-authenticated",
+    "note": "Guild record of the July 20, 2026 founding article."
+  },
+  "version": "0.1",
+  "editorial_status": "verbatim-extract",
+  "epistemic_class": "proposed-inquiry",
+  "endorsement": null,
+  "rights": {
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Bridgewright Guild / Arthvidya",
+    "scope": "Eligible original text. Guild identity, identifying marks, and third-party material are excluded."
+  },
+  "canonical_url": "https://bridgewrightguild.com/foundational-inquiry/#architectural-frameworks",
+  "relationships": [
+    {
+      "id": "founding-article",
+      "basis": "Verbatim extract from the founding article."
+    }
+  ],
+  "public_eligible": true,
+  "body": "Bridgewright converts those inquiries into maps, principles, and design questions identifying where human authorship is being weakened and where it can still be preserved. Potential areas of inquiry and design include:\n•\tMemory rights & portable continuity\n•\tConsent over persistent AI memory\n•\tDomains of unaided judgment\n•\tRelationship-aware forgetting\n•\tDistributed agency in AI-mediated institutions"
+}

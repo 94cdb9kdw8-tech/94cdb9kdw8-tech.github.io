@@ -40,13 +40,17 @@
       {
         "label": "The Weight of Civilizations",
         "url": "https://bridgewrightguild.com/cabinet/the-weight-of-civilizations/"
+      },
+      {
+        "label": "The Castamere Principle",
+        "url": "https://bridgewrightguild.com/cabinet/the-castamere-principle/"
       }
     ]
   },
   {
     "id": "library",
-    "title": "The Library",
-    "description": "A reading gateway to the four Reflections essays.",
+    "title": "Four Reflections",
+    "description": "The four Reflections essays in the Guild Archive.",
     "url": "library/",
     "image": "assets/project-library.svg",
     "order": 35,
@@ -56,7 +60,7 @@
   {
     "id": "archive",
     "title": "The Archive",
-    "description": "A gateway to the existing Scrolls and Artifacts collections.",
+    "description": "A curated gateway to Reflections, Scrolls and Artifacts on Scenario.",
     "url": "archive/",
     "image": "assets/project-archive.svg",
     "order": 40,

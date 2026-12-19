@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "id": "chronology-conception",
+  "type": "chronology",
+  "title": "Conception",
+  "author": "Arthvidya",
+  "date": "2024",
+  "date_precision": "year-approximate",
+  "provenance": {
+    "source_type": "Founder recollection",
+    "source_locator": null,
+    "verification_status": "recollection-unconfirmed",
+    "note": "Guild recollection of its conception."
+  },
+  "version": "0.1",
+  "editorial_status": "editorial-context",
+  "epistemic_class": "founder-recollection",
+  "endorsement": null,
+  "rights": {
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Bridgewright Guild / Arthvidya",
+    "scope": "Eligible original text. Guild identity, identifying marks, and third-party material are excluded."
+  },
+  "canonical_url": "https://bridgewrightguild.com/foundational-inquiry/#chronology-conception",
+  "relationships": [
+    {
+      "id": "founding-article",
+      "basis": "Chronology concerns the development of the founding inquiry."
+    }
+  ],
+  "public_eligible": true,
+  "body": "The Guild was conceived.",
+  "date_label": "Late 2024"
+}

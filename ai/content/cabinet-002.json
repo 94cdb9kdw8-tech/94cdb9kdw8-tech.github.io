@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0.0",
+  "id": "cabinet-002",
+  "type": "exhibit-synopsis",
+  "title": "The Castamere Principle: An Anatomy of Unequal Consequence",
+  "author": "Arthvidya",
+  "date": null,
+  "date_precision": null,
+  "provenance": {
+    "source_type": "canonical-exhibit-synopsis",
+    "source_locator": "https://bridgewrightguild.com/cabinet/the-castamere-principle/",
+    "note": "Synopsis and assumptions correspond to Cabinet Artifact 002, Edition 0.1."
+  },
+  "version": "0.1",
+  "editorial_status": "edition-synopsis",
+  "epistemic_class": "conceptual-inquiry",
+  "endorsement": null,
+  "rights": {
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "scope": "Eligible original editorial content only. Third-party literary references and identifying marks remain excluded.",
+    "attribution": "Bridgewright Guild / Arthvidya"
+  },
+  "canonical_url": "https://bridgewrightguild.com/cabinet/the-castamere-principle/",
+  "relationships": [
+    {
+      "id": "abundance-paradox",
+      "basis": "The exhibit’s original brief connects its closing question about abundant intelligence to the Guild’s inquiry into agency."
+    }
+  ],
+  "public_eligible": true,
+  "body": "A visual essay on apparent equality, unequal capacity to absorb adversity, and the uneven cost of enforcing rules, asking whether broader access to intelligence also distributes sovereignty.",
+  "assumptions": {
+    "type": "deterministic_hypothetical",
+    "version": "0.1",
+    "currency": "USD",
+    "monthly_expense": 6000,
+    "participants": [
+      {
+        "id": "a",
+        "label": "Person A",
+        "starting_reserves": 45000
+      },
+      {
+        "id": "b",
+        "label": "Person B",
+        "starting_reserves": 37000000
+      }
+    ],
+    "initial_event": {
+      "months": 0,
+      "expense": 0
+    },
+    "illustrative_event": {
+      "months": 6,
+      "expense": 10000
+    },
+    "duration_unit": "whole months",
+    "expense_precision": "USD cents",
+    "exclusions": [
+      "investment returns",
+      "taxation",
+      "insurance",
+      "borrowing",
+      "new income"
+    ],
+    "note": "These are illustrative hypothetical inputs. Reserve exhaustion makes no prediction about the participant’s financial or personal outcome."
+  }
+}

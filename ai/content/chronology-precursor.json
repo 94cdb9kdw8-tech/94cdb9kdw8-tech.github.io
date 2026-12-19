@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0.0",
+  "id": "chronology-precursor",
+  "type": "chronology",
+  "title": "Dated public precursor",
+  "author": "Arthvidya",
+  "date": "2025-04-25",
+  "date_precision": "day",
+  "provenance": {
+    "source_type": "Dated public precursor",
+    "source_locator": "https://x.com/BrdgwrghtGld/status/1915889753561698574",
+    "verification_status": "not-independently-authenticated",
+    "note": "Guild record of the April 25, 2025 public precursor."
+  },
+  "version": "0.1",
+  "editorial_status": "verbatim-extract",
+  "epistemic_class": "dated-source",
+  "endorsement": null,
+  "rights": {
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Bridgewright Guild / Arthvidya",
+    "scope": "Eligible original text. Guild identity, identifying marks, and third-party material are excluded."
+  },
+  "canonical_url": "https://bridgewrightguild.com/foundational-inquiry/#chronology-precursor",
+  "relationships": [
+    {
+      "id": "founding-article",
+      "basis": "Chronology concerns the development of the founding inquiry."
+    }
+  ],
+  "public_eligible": true,
+  "body": "those who cross the sprawl must have not one companion, but a woven braid of presence. a guild or maybe a fellowship.",
+  "date_label": "April 2025",
+  "hashtag": "#scenario01191991"
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "id": "study",
+  "type": "operating-layer",
+  "title": "Foundational Inquiry",
+  "author": "Arthvidya",
+  "date": "2026-07-20",
+  "date_precision": "day",
+  "provenance": {
+    "source_type": "Founding article",
+    "source_locator": "https://x.com/BrdgwrghtGld/status/2079338279485259854",
+    "verification_status": "not-independently-authenticated",
+    "note": "Guild record of the July 20, 2026 founding article."
+  },
+  "version": "0.1",
+  "editorial_status": "verbatim-extract",
+  "epistemic_class": "institutional-description",
+  "endorsement": null,
+  "rights": {
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Bridgewright Guild / Arthvidya",
+    "scope": "Eligible original text. Guild identity, identifying marks, and third-party material are excluded."
+  },
+  "canonical_url": "https://bridgewrightguild.com/foundational-inquiry/#study",
+  "relationships": [
+    {
+      "id": "founding-article",
+      "basis": "Verbatim extract from the founding article."
+    }
+  ],
+  "public_eligible": true,
+  "body": "The Guild studies the conditions that allow human beings to retain identity, agency, and continuity under technological asymmetry. Its questions span human memory, machine memory, attention, judgment, relationship architecture, intergenerational transmission, and institutional design."
+}

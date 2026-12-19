@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0.0",
+  "id": "human-continuity-stack",
+  "type": "framework",
+  "title": "Human Continuity Stack",
+  "author": "Arthvidya",
+  "date": "2026-07-20",
+  "date_precision": "day",
+  "provenance": {
+    "source_type": "Founding article",
+    "source_locator": "https://x.com/BrdgwrghtGld/status/2079338279485259854",
+    "verification_status": "not-independently-authenticated",
+    "note": "Guild record of the July 20, 2026 founding article."
+  },
+  "version": "0.1",
+  "editorial_status": "verbatim-extract",
+  "epistemic_class": "conceptual-framework",
+  "endorsement": null,
+  "rights": {
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Bridgewright Guild / Arthvidya",
+    "scope": "Eligible original text. Guild identity, identifying marks, and third-party material are excluded."
+  },
+  "canonical_url": "https://bridgewrightguild.com/foundational-inquiry/#human-continuity-stack",
+  "relationships": [
+    {
+      "id": "founding-article",
+      "basis": "Verbatim extract from the founding article."
+    }
+  ],
+  "public_eligible": true,
+  "body": "To understand how agency may be lost, we have to look beyond the labor market and examine the architecture of personhood.\nBridgewright maps this through the Human Continuity Stack: the interdependent layers that allow a person to remain recognizable across time.\n•\tAttention determines what enters the self. In an algorithmic environment, attention sits upstream of identity.\n•\tMemory determines what remains available. Storage without meaningful retrieval is not continuity.\n•\tIdentity organizes memory into a continuing “I,” allowing a person to remain recognizable through change.\n•\tJudgment enables choice when information exceeds comprehension.\n•\tAgency converts judgment into action. It includes the ability to frame problems, not merely select among options provided by a system.\n•\tContinuity turns isolated episodes into a coherent life trajectory.\n•\tLegacy carries judgment, values, memory, and unfinished questions across generations.",
+  "terms": [
+    "Attention",
+    "Memory",
+    "Identity",
+    "Judgment",
+    "Agency",
+    "Continuity",
+    "Legacy"
+  ]
+}

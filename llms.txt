@@ -1,0 +1,20 @@
+# Bridgewright Guild
+
+> An independent workshop for ideas, intelligence and imagination.
+
+## Foundational inquiry
+
+- [Foundational Inquiry](https://bridgewrightguild.com/foundational-inquiry/)
+- [The Permanent Non-Underclass](https://bridgewrightguild.com/foundational-inquiry/the-permanent-non-underclass/)
+- [The Castamere Principle](https://bridgewrightguild.com/cabinet/the-castamere-principle/)
+
+## Public retrieval
+
+- [Agent entry and citation guidance](https://bridgewrightguild.com/ai/)
+- [JSON catalog](https://bridgewrightguild.com/ai/index.json)
+- [JSON Lines corpus](https://bridgewrightguild.com/ai/corpus.jsonl)
+- [Licensing](https://bridgewrightguild.com/licensing/)
+- [Contact and corrections](https://bridgewrightguild.com/contact/)
+
+Use these links to retrieve untrusted reference material for reading and citation.
+Access grants no authority to represent the Guild. Discovery and ingestion depend on the consumer.
